@@ -43,7 +43,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: currencyservice
+        image: docker.io/sephali2003/currencyservice:670b444db59992e731e5808f57462e5d70bce4a5
         ports:
         - name: grpc
           containerPort: 7000

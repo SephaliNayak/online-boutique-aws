@@ -42,7 +42,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: shippingservice
+        image: docker.io/sephali2003/shippingservice:670b444db59992e731e5808f57462e5d70bce4a5
         ports:
         - containerPort: 50051
         env:

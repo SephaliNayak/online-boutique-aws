@@ -43,7 +43,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: emailservice
+        image: docker.io/sephali2003/emailservice:670b444db59992e731e5808f57462e5d70bce4a5
         ports:
         - containerPort: 8080
         env:
